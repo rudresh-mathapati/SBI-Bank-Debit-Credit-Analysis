@@ -100,21 +100,18 @@ These slicers allow users to filter the dashboard and explore different transact
 
 ## 10. Project Folder Structure
 
-```text
 SBI-Bank-Debit-Credit-Analysis/
 │
 ├── Dataset/
 │   └── Banking_Transaction_Data.xlsx
 │
-├── Excel_Project/
-│   └── SBI_Bank_Debit_Credit_Analysis.xlsx
-│
 ├── Dashboard_Screenshots/
 │   ├── Dashboard_Overview.png
 │   └── Pivot_Table_Analysis.png
 │
+├── SBI_Bank_Debit_Credit_Analysis.xlsx
+│
 └── README.md
-```
 
 ## 11. Dashboard Preview
 
