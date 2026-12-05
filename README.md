@@ -99,6 +99,8 @@ These slicers allow users to filter the dashboard and explore different transact
 - Branch transaction growth analysis highlights monthly increases and decreases.
 
 ## 10. Project Folder Structure
+
+```text
 SBI-Bank-Debit-Credit-Analysis/
 │
 ├── Dataset/
@@ -111,7 +113,7 @@ SBI-Bank-Debit-Credit-Analysis/
 ├── SBI_Bank_Debit_Credit_Analysis.xlsx
 │
 └── README.md
-
+```
 
 ## 11. Dashboard Preview
 
