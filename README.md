@@ -110,8 +110,8 @@ SBI-Bank-Debit-Credit-Analysis/
 │   └── SBI_Bank_Debit_Credit_Analysis.xlsx
 │
 ├── Dashboard_Screenshots/
-│   ├── Dashboard.png
-│   └── Pivot_Tables.png
+│   ├── Dashboard_Overview.png
+│   └── Pivot_Table_Analysis.png
 │
 └── README.md
 ```
@@ -120,11 +120,11 @@ SBI-Bank-Debit-Credit-Analysis/
 
 ### Dashboard Overview
 
-![SBI Bank Dashboard](Dashboard_Screenshots/Dashboard.png)
+![SBI Bank Dashboard](Dashboard_Screenshots/Dashboard_Overview.png)
 
 ### Pivot Table Analysis
 
-![Pivot Table Analysis](Dashboard_Screenshots/Pivot_Tables.png)
+![Pivot Table Analysis](Dashboard_Screenshots/Pivot_Table_Analysis.png)
 
 ## 12. Conclusion
 
